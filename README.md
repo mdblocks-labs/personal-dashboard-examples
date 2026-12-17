@@ -18,7 +18,6 @@ and open its page. Each workflow's `block.md` says how to get the file.
 From a terminal, in a copy of this repository:
 
 ```sh
-mdb data init amazon_orders --kind files
 mdb data add amazon_orders "Your Orders.zip"
 mdb run amazon_spending --preset amazon_spending/presets/default.yaml
 ```
