@@ -1,0 +1,5 @@
+mdblocks: 1
+given:
+  exports: "@nothing_found"
+expect_state: failed
+expect_error: harness_error

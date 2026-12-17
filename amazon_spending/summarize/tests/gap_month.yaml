@@ -1,0 +1,7 @@
+mdblocks: 1
+given:
+  orders: "@gap_month.orders.arrow"
+expect:
+  items: "@gap_month.items.arrow"
+  months: "@gap_month.months.arrow"
+  summary: "@gap_month.summary.arrow"

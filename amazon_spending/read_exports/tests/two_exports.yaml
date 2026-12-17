@@ -1,0 +1,6 @@
+mdblocks: 1
+given:
+  exports: "@two_exports"
+expect:
+  orders: "@two_exports.orders.arrow"
+  source: {"value":{"file":"2026-12 export.zip/Your Orders/Retail.OrderHistory.1/Retail.OrderHistory.1.csv","exports_found":2,"rows":3,"first_order":"2026-04-02","last_order":"2026-11-03","cancelled":0,"unreadable_amounts":0,"unreadable_dates":0}}

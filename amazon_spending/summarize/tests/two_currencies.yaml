@@ -1,0 +1,7 @@
+mdblocks: 1
+given:
+  orders: "@two_currencies.orders.arrow"
+expect:
+  items: "@two_currencies.items.arrow"
+  months: "@two_currencies.months.arrow"
+  summary: "@two_currencies.summary.arrow"

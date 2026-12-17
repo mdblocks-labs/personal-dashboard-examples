@@ -1,0 +1,6 @@
+mdblocks: 1
+given:
+  exports: "@cancelled_and_unreadable"
+expect:
+  orders: "@cancelled_and_unreadable.orders.arrow"
+  source: {"value":{"file":"Retail.OrderHistory.1.csv","exports_found":1,"rows":2,"first_order":"2026-09-01","last_order":"2026-10-01","cancelled":1,"unreadable_amounts":1,"unreadable_dates":1}}
