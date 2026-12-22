@@ -13,7 +13,7 @@ ports:
 card:
   usage:
     - workflow
-  field: Personal / Spending / Dashboards
+  field: Data processing / Reports / Dashboards
 ---
 
 # amazon_spending

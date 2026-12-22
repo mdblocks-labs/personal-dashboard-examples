@@ -1,6 +1,5 @@
 ---
 mdblocks: 1
-title: Amazon spending
 ---
 
 # Amazon spending

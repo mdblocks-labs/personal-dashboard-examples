@@ -3,7 +3,7 @@ mdblocks: 1
 name: Personal dashboards
 description: Charts over the files services let you download about yourself, such as an Amazon order history, run on your own computer.
 license: MIT
-field: Personal / Spending / Dashboards
+field: Data processing / Reports / Dashboards
 ---
 
 # Personal dashboards
