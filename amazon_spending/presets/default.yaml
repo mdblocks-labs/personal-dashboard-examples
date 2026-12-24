@@ -1,2 +1,2 @@
 in:
-  exports: dataset://amazon_orders@main
+  exports: dataset://amazon_orders

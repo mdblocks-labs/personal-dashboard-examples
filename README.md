@@ -11,6 +11,8 @@ computer.
 
 ## Try one
 
+You need mdBlocks 0.1.22 or later.
+
 In the mdBlocks app, get the dashboard from the Hub, open its dataset, choose
 **Add files** and pick the file the service gave you, then run the workflow
 and open its page. Each workflow's `block.md` says how to get the file.
