@@ -5,20 +5,7 @@ mdblocks: 1
 # Amazon spending
 
 What you paid Amazon each month, the latest month against the 12 before it,
-and what you spent the most on. Every number comes from the order history
-you added and the run that read it.
-
-## Add your order history
-
-1. On Amazon, open **Privacy Central**, choose **Request Your Data**, then
-   **Your Orders**, and submit. Amazon asks you to confirm by email.
-2. Amazon emails a download link when the file is ready, usually within a
-   few hours to a few days.
-3. Download the zip. Open the `amazon_orders` dataset, choose **Add files**,
-   and pick the zip without opening it.
-4. Run `amazon_spending`. Come back here to see the results.
-
-To update this page later, add a newer export the same way and run again.
+and what you spent the most on. Below each figure is the run it comes from.
 
 ## This month
 
@@ -71,6 +58,18 @@ value: amazon_spending/summarize.months
 display:
   sort: "-month"
 ```
+
+## Add your order history
+
+1. On Amazon, open **Privacy Central**, choose **Request Your Data**, then
+   **Your Orders**, and submit. Amazon asks you to confirm by email.
+2. Amazon emails a download link when the file is ready, usually within a
+   few hours to a few days.
+3. Download the zip. Open the `amazon_orders` dataset, choose **Add files**,
+   and pick the zip without opening it.
+4. Run `amazon_spending`. Come back here to see the results.
+
+To update this page later, add a newer export the same way and run again.
 
 ## What these numbers leave out
 
