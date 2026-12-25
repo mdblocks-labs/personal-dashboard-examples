@@ -24,4 +24,6 @@ mdb data add amazon_orders "Your Orders.zip"
 mdb run amazon_spending --preset amazon_spending/presets/default.yaml
 ```
 
-The test cases read invented exports only: `mdb test amazon_spending`.
+To see a dashboard before your file arrives, run it with its sample, an
+invented order history: `mdb run amazon_spending --preset sample`. The test
+cases read invented exports too: `mdb test amazon_spending`.
